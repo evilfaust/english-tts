@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.env
+*.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+
+# TTS models (large files)
+backend/models/
+backend/kokoro-models/
+backend/coqui-voices/
+
+# macOS
+.DS_Store
